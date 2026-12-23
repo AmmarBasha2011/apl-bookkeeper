@@ -1,0 +1,20 @@
+{
+  "name": "bookkeeper",
+  "package": "apache-bookkeeper-client",
+  "version": "1.0.0",
+  "title": "مكتبة bookkeeper للغة APL",
+  "description": "مكتبة bookkeeper للغة APL. كلمات عربية للغة APL تلف حزمة bookkeeper.",
+  "entry": "bookkeeper_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "apache-bookkeeper-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bookkeeper"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bookkeeper"
+}
